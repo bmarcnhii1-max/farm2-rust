@@ -1,5 +1,5 @@
 /target/
-/docs/
+/docs/**/*.png
 /farm2-rust.exe
 /profile.json
 /profile.test-l13.json
